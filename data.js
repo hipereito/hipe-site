@@ -48,6 +48,7 @@ const SHOWS = [
       "第二夜　2026年12月6日（日）18:00開演（17:00開場）",
     ],
     venue: "こんどう珈琲 テラス",
+    note: "パントマイム・ダンスで出演（第一夜 11/22・第二夜 12/6 の全2夜）",
     address: "愛知県愛知郡東郷町諸輪中木戸西87-1",
     price: [
       "一般 3,800円／小学生以下 2,500円",
@@ -60,7 +61,7 @@ const SHOWS = [
     ],
     reserve: [
       { label: "第一夜 11/22 を予約", until: "2026-11-22", url: "https://docs.google.com/forms/d/e/1FAIpQLSeaBsCWq4ZJcIt2g7NsgGeKhA6G28L-Ob1NYWxB6y5GQi8_rg/viewform" },
-      { label: "第二夜 12/6 を予約", url: "https://forms.gle/vunEJWA7fmFtAqMM7" },
+      { label: "第二夜 12/6 を予約", until: "2026-12-06", url: "https://forms.gle/vunEJWA7fmFtAqMM7" },
     ],
     links: [
       { label: "会場アクセス（Googleマップ）", url: "https://www.google.com/maps/search/?api=1&query=%E3%81%93%E3%82%93%E3%81%A9%E3%81%86%E7%8F%88%E7%90%B2%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E6%84%9B%E7%9F%A5%E9%83%A1%E6%9D%B1%E9%83%B7%E7%94%BA%E8%AB%B8%E8%BC%AA%E4%B8%AD%E6%9C%A8%E6%88%B8%E8%A5%BF87-1" },
