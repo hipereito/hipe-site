@@ -64,7 +64,6 @@ const SHOWS = [
       { label: "第二夜 12/6 を予約", until: "2026-12-06", url: "https://forms.gle/vunEJWA7fmFtAqMM7" },
     ],
     links: [
-      { label: "会場アクセス（Googleマップ）", url: "https://www.google.com/maps/search/?api=1&query=%E3%81%93%E3%82%93%E3%81%A9%E3%81%86%E7%8F%88%E7%90%B2%20%E6%84%9B%E7%9F%A5%E7%9C%8C%E6%84%9B%E7%9F%A5%E9%83%A1%E6%9D%B1%E9%83%B7%E7%94%BA%E8%AB%B8%E8%BC%AA%E4%B8%AD%E6%9C%A8%E6%88%B8%E8%A5%BF87-1" },
       { label: "チラシ裏面（出演者紹介）", url: "assets/luna-back.jpg" },
       { label: "公式Instagram", url: "https://www.instagram.com/nad__luna" },
     ],
@@ -101,7 +100,6 @@ const SHOWS = [
     ],
     links: [
       { label: "公演詳細", url: "https://ludo.jp/2026/11/happy-snow-globe-2026/" },
-      { label: "会場アクセス", url: "https://ludo.jp/access/" },
       { label: "キャスト表 12/18", url: "assets/hsg-cast-1218.jpg" },
       { label: "キャスト表 12/19", url: "assets/hsg-cast-1219.jpg" },
       { label: "キャスト表 12/20", url: "assets/hsg-cast-1220.jpg" },
@@ -139,7 +137,7 @@ const SHOWS = [
       { label: "ご予約はこちら（CoRichチケット！）", url: "https://s-ah.corich.co/s-ah-202702/common?elu=101" },
     ],
     links: [
-      { label: "公演詳細", url: "https://mime1166.com/stage/2027-02-06-07-new-asobiba09/" },
+      { label: "公演詳細", url: "https://mime1166.com/stage/2027-02-06-07-new-asobiba19/" },
       { label: "会場の公演ページ（新開地アートひろば）", url: "https://s-ah.jp/events/17881/" },
       { label: "チラシ裏面（ワークショップ・アクセス）", url: "assets/kenchiku-back.jpg" },
     ],
@@ -159,8 +157,8 @@ const SHOWS = [
     venue: "エンターテイメントダイニング BERONICA",
     access: "京阪・JR「京橋」駅 徒歩3分／地下鉄長堀鶴見緑地線「京橋」駅 徒歩5分",
     price: [
-      "撮影可能VIP席（24席）10,000円 ― 2026年12月1日（火）22:00発売",
-      "一般指定席 6,500円／小学生以下 3,500円 ― 2026年12月2日（水）22:00発売",
+      "撮影可能VIP席（24席）10,000円",
+      "一般指定席 6,500円／小学生以下 3,500円",
       "全席指定／1ドリンク付き／当日券は＋500円",
     ],
     credits: [
